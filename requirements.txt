@@ -1,0 +1,5 @@
+allure-python-commons
+pytest
+requests
+allure-pytest
+pytest-xdist
